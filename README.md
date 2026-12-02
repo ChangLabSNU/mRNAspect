@@ -5,6 +5,8 @@ sequencing (RNA004). From one run, mRNAspect measures the sequence identity, tra
 completeness and poly(A) tail length of every construct, and updates the results while the
 flow cell is still sequencing.
 
+Preprint out now: ([bioRxiv](https://www.biorxiv.org/content/10.64898/2026.11.24.768843v1))
+
 It also corrects the biases of N¹-methylpseudouridine (m1Ψ), which often replaces uridine
 in therapeutic mRNA, with a basecaller fine-tuned on m1Ψ RNA and a poly(A) correction from
 the reference sequence ([how](docs/m1psi_correction.md)).
